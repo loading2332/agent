@@ -19,7 +19,9 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@z-agent/core": ["../../packages/core/src"],
+      "@z-agent/tools": ["../../packages/tools/src"]
     }
   },
   "include": [

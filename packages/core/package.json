@@ -1,0 +1,8 @@
+{
+  "name": "@z-agent/core",
+  "version": "0.1.0",
+  "main": "src/index.ts",
+  "dependencies": {
+    "ts-morph": "^22.0.0"
+  }
+}
